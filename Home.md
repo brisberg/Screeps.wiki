@@ -2,4 +2,4 @@
 
 ## Projects:
 
-- Amber
+- [[Amber|Project: Amber]]
